@@ -1,3 +1,9 @@
-To @ explore strange new worlds,
+To boldly lead the B1 branch,
 To seek out new life and new civilizations?
-Lab1 manual edit after initial commit.
+B1 keeps its own path.
+Merged with C4: the branch history now converges.
+To boldly probe the B2 branch,
+To seek out new life and new civilizations?
+B2 charts a separate route.
+All branch paths now converge here.
+Scenario3 IDE Git workflow validation line.
